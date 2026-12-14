@@ -1,4 +1,4 @@
-# ContactMe
+# ContactMe auth system
 
 A simple user authentication system built with **Next.js**, **TypeScript**, and **PostgreSQL**.
 
